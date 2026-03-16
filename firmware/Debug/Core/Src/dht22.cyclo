@@ -1,0 +1,6 @@
+../Core/Src/dht22.c:11:13:delay_us	2
+../Core/Src/dht22.c:18:16:wait_while	3
+../Core/Src/dht22.c:30:13:pin_output	1
+../Core/Src/dht22.c:41:13:pin_input	1
+../Core/Src/dht22.c:51:6:DHT22_Init	1
+../Core/Src/dht22.c:62:16:DHT22_Read	12

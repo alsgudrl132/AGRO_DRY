@@ -1,9 +1,9 @@
 ../Core/Src/main.c:74:13:relay_off	8	static
-../Core/Src/main.c:81:13:lcd_update	64	static
-../Core/Src/main.c:99:13:lcd_fault	16	static
-../Core/Src/main.c:108:13:flash_load	24	static
-../Core/Src/main.c:122:13:flash_save	48	static
-../Core/Src/main.c:156:5:main	48	static
-../Core/Src/main.c:316:6:SystemClock_Config	88	static
-../Core/Src/main.c:347:6:HAL_TIM_PeriodElapsedCallback	16	static
-../Core/Src/main.c:358:6:Error_Handler	8	static,ignoring_inline_asm
+../Core/Src/main.c:81:13:lcd_update	72	static
+../Core/Src/main.c:102:13:lcd_fault	16	static
+../Core/Src/main.c:111:13:flash_load	24	static
+../Core/Src/main.c:125:13:flash_save	48	static
+../Core/Src/main.c:159:5:main	48	static
+../Core/Src/main.c:319:6:SystemClock_Config	88	static
+../Core/Src/main.c:350:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:361:6:Error_Handler	8	static,ignoring_inline_asm

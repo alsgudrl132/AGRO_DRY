@@ -15,7 +15,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-#include "dht11.h"
+#include "dht22.h"
 #include "lcd_i2c.h"
 #include <stdio.h>
 #include <string.h>
@@ -52,7 +52,7 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-DHT11_t  sensor;
+DHT22_t  sensor;
 float    setTemp     = SET_TEMP_DEFAULT;
 uint8_t  heaterOn    = 0;
 uint8_t  errCount    = 0;   /* 연속 센서 오류 카운터 */
@@ -78,7 +78,7 @@ static void relay_off(void)
 }
 
 /* ── LCD 정상 화면 갱신 ── */
-static void lcd_update(DHT11_t *s, float st, uint8_t heat)
+static void lcd_update(DHT22_t *s, float st, uint8_t heat)
 {
     char buf[17];
     int t_i = (int)s->temperature;
@@ -89,8 +89,11 @@ static void lcd_update(DHT11_t *s, float st, uint8_t heat)
     snprintf(buf, 17, "T:%2d.%dC S:%2dC  ", t_i, t_d, (int)st);
     LCD_PrintStr(buf);
 
+    int h_i = (int)s->humidity;
+    int h_d = (int)((s->humidity - (float)h_i) * 10.0f);
+
     LCD_SetCursor(0, 1);
-    snprintf(buf, 17, "H:%2d%%  %s", (int)s->humidity,
+    snprintf(buf, 17, "H:%2d.%d%% %s", h_i, h_d,
              heat ? "HEAT:ON " : "HEAT:OFF");
     LCD_PrintStr(buf);
 }
@@ -178,7 +181,7 @@ int main(void)
 
   /* USER CODE BEGIN 2 */
 
-  /* TIM2 시작 — DHT11 µs 타이밍 */
+  /* TIM2 시작 — DHT22 µs 타이밍 */
   HAL_TIM_Base_Start(&htim2);
 
   /* 부팅 시 릴레이 명시적 OFF */
@@ -187,8 +190,8 @@ int main(void)
   /* 저장된 목표온도 불러오기 */
   flash_load();
 
-  /* DHT11 초기화 */
-  DHT11_Init(&sensor, DHT11_PIN_GPIO_Port, DHT11_PIN_Pin, &htim2);
+  /* DHT22 초기화 */
+  DHT22_Init(&sensor, DHT11_PIN_GPIO_Port, DHT11_PIN_Pin, &htim2);
 
   /* LCD 초기화 — 주소 안 맞으면 0x27 → 0x3F */
   LCD_Init(&hi2c1, 0x27, 16, 2);
@@ -256,9 +259,9 @@ int main(void)
             continue;
         }
 
-        DHT11_Status_t st = DHT11_Read(&sensor);
+        DHT22_Status_t st = DHT22_Read(&sensor);
 
-        if (st == DHT11_OK)
+        if (st == DHT22_OK)
         {
             errCount = 0;
 
@@ -297,8 +300,8 @@ int main(void)
             else
             {
                 char buf[17];
-                snprintf(buf, 17, "ERR %d/5 DHT11  ", errCount);
-                lcd_fault(buf, "Check DHT11 wir.");
+                snprintf(buf, 17, "ERR %d/5 DHT22  ", errCount);
+                lcd_fault(buf, "Check DHT22 wir.");
             }
         }
     }
@@ -322,7 +325,7 @@ void SystemClock_Config(void)
   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
 
   RCC_OscInitStruct.OscillatorType = RCC_OSCILLATORTYPE_HSE;
-  RCC_OscInitStruct.HSEState       = RCC_HSE_BYPASS;
+  RCC_OscInitStruct.HSEState       = RCC_HSE_ON;
   RCC_OscInitStruct.PLL.PLLState   = RCC_PLL_ON;
   RCC_OscInitStruct.PLL.PLLSource  = RCC_PLLSOURCE_HSE;
   RCC_OscInitStruct.PLL.PLLM       = 4;
