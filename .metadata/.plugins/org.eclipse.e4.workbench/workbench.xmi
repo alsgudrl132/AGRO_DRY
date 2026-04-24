@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="ASCII"?>
 <application:Application xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:advanced="http://www.eclipse.org/ui/2010/UIModel/application/ui/advanced" xmlns:application="http://www.eclipse.org/ui/2010/UIModel/application" xmlns:basic="http://www.eclipse.org/ui/2010/UIModel/application/ui/basic" xmlns:menu="http://www.eclipse.org/ui/2010/UIModel/application/ui/menu" xmi:id="_zKZfoCEoEfGMHOkheom5Ww" elementId="org.eclipse.e4.legacy.ide.application" contributorURI="platform:/plugin/org.eclipse.ui.workbench" selectedElement="_zKZfoSEoEfGMHOkheom5Ww" bindingContexts="_zKeYMSEoEfGMHOkheom5Ww">
-  <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;workbench>&#xD;&#xA;&lt;mruList>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;stm32f4xx_hal_conf.h&quot; tooltip=&quot;firmware/Core/Inc/stm32f4xx_hal_conf.h&quot;>&#xD;&#xA;&lt;persistable path=&quot;/firmware/Core/Inc/stm32f4xx_hal_conf.h&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;dht11.c&quot; tooltip=&quot;firmware/Core/Src/dht11.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/firmware/Core/Src/dht11.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;i2c.c&quot; tooltip=&quot;firmware/Core/Src/i2c.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/firmware/Core/Src/i2c.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; tooltip=&quot;firmware/Core/Src/main.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/firmware/Core/Src/main.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.h&quot; tooltip=&quot;firmware/Core/Inc/main.h&quot;>&#xD;&#xA;&lt;persistable path=&quot;/firmware/Core/Inc/main.h&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;dht11.h&quot; tooltip=&quot;firmware/Core/Inc/dht11.h&quot;>&#xD;&#xA;&lt;persistable path=&quot;/firmware/Core/Inc/dht11.h&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;/mruList>&#xD;&#xA;&lt;/workbench>"/>
+  <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;workbench>&#xA;&lt;mruList>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;com.st.stm32cube.ide.mcu.ide.mx.editor.id&quot; name=&quot;firmware.ioc&quot; tooltip=&quot;firmware/firmware.ioc&quot;>&#xA;&lt;persistable path=&quot;/firmware/firmware.ioc&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;stm32f4xx_hal_conf.h&quot; tooltip=&quot;firmware/Core/Inc/stm32f4xx_hal_conf.h&quot;>&#xA;&lt;persistable path=&quot;/firmware/Core/Inc/stm32f4xx_hal_conf.h&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;dht11.c&quot; tooltip=&quot;firmware/Core/Src/dht11.c&quot;>&#xA;&lt;persistable path=&quot;/firmware/Core/Src/dht11.c&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;i2c.c&quot; tooltip=&quot;firmware/Core/Src/i2c.c&quot;>&#xA;&lt;persistable path=&quot;/firmware/Core/Src/i2c.c&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; tooltip=&quot;firmware/Core/Src/main.c&quot;>&#xA;&lt;persistable path=&quot;/firmware/Core/Src/main.c&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.h&quot; tooltip=&quot;firmware/Core/Inc/main.h&quot;>&#xA;&lt;persistable path=&quot;/firmware/Core/Inc/main.h&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;dht11.h&quot; tooltip=&quot;firmware/Core/Inc/dht11.h&quot;>&#xA;&lt;persistable path=&quot;/firmware/Core/Inc/dht11.h&quot;/>&#xA;&lt;/file>&#xA;&lt;/mruList>&#xA;&lt;/workbench>"/>
   <tags>activeSchemeId:org.eclipse.ui.defaultAcceleratorConfiguration</tags>
   <children xsi:type="basic:TrimmedWindow" xmi:id="_zKZfoSEoEfGMHOkheom5Ww" elementId="IDEWindow" contributorURI="platform:/plugin/org.eclipse.ui.workbench" selectedElement="_zKZfoiEoEfGMHOkheom5Ww" x="779" y="171" width="1050" height="768">
     <persistedState key="coolBarVisible" value="true"/>
     <persistedState key="perspectiveBarVisible" value="true"/>
     <persistedState key="isRestored" value="true"/>
+    <persistedState key="show_in_time" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;show_in_time/>"/>
+    <persistedState key="workingSets" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;workingSets/>"/>
+    <persistedState key="aggregateWorkingSetId" value="Aggregate for window 1776993309254"/>
     <tags>topLevel</tags>
+    <tags>shellMaximized</tags>
     <children xsi:type="basic:PartSashContainer" xmi:id="_zKZfoiEoEfGMHOkheom5Ww" selectedElement="_zKZfoyEoEfGMHOkheom5Ww" horizontal="true">
       <children xsi:type="advanced:PerspectiveStack" xmi:id="_zKZfoyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.ide.perspectivestack" containerData="7500" selectedElement="_zKZfpCEoEfGMHOkheom5Ww">
         <children xsi:type="advanced:Perspective" xmi:id="_zKZfpCEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.ui.CPerspective" selectedElement="_zKZfpSEoEfGMHOkheom5Ww" label="C/C++" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/view16/c_pers.gif">
@@ -164,7 +168,7 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKb8kyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.internal.introview" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Information Center" iconURI="platform:/plugin/org.eclipse.ui/icons/full/eview16/defaultview_misc.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.ui.internal.ViewIntroAdapterPart"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.ui"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view>&#xD;&#xA;&lt;presentation currentPage=&quot;file:///C:/ST/STM32CubeIDE_2.0.0/STM32CubeIDE/configuration/org.eclipse.osgi/73/0/.cp/welcome/index.html&quot; restore=&quot;true&quot;/>&#xD;&#xA;&lt;standbyPart/>&#xD;&#xA;&lt;/view>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view>&#xA;&lt;presentation currentPage=&quot;file:///Applications/STM32CubeIDE.app/Contents/Eclipse/configuration/org.eclipse.osgi/73/0/.cp/welcome/index.html&quot; restore=&quot;true&quot;/>&#xA;&lt;standbyPart/>&#xA;&lt;/view>"/>
       <tags>View</tags>
       <tags>categoryTag:General</tags>
       <menus xmi:id="_zKb8lCEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.internal.introview">
@@ -183,14 +187,14 @@
       <children xsi:type="basic:PartStack" xmi:id="_zKb8mCEoEfGMHOkheom5Ww" elementId="org.eclipse.e4.primaryDataStack" selectedElement="_zKb8mSEoEfGMHOkheom5Ww">
         <tags>EditorStack</tags>
         <tags>org.eclipse.e4.primaryDataStack</tags>
-        <tags>noFocus</tags>
         <tags>active</tags>
         <children xsi:type="basic:Part" xmi:id="_zKb8mSEoEfGMHOkheom5Ww" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="main.c" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/obj16/c_file_obj.gif" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; partName=&quot;main.c&quot; title=&quot;main.c&quot; tooltip=&quot;firmware/Core/Src/main.c&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/firmware/Core/Src/main.c&quot;/>&#xD;&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;837&quot; selectionTopPixel=&quot;0&quot;/>&#xD;&#xA;&lt;/editor>"/>
+          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; partName=&quot;main.c&quot; title=&quot;main.c&quot; tooltip=&quot;firmware/Core/Src/main.c&quot;>&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/firmware/Core/Src/main.c&quot;/>&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;11987&quot; selectionTopPixel=&quot;5430&quot;/>&#xA;&lt;/editor>"/>
           <tags>Editor</tags>
           <tags>removeOnHide</tags>
           <tags>org.eclipse.cdt.ui.editor.CEditor</tags>
           <tags>active</tags>
+          <tags>activeOnClose</tags>
         </children>
         <children xsi:type="basic:Part" xmi:id="_zKb8nSEoEfGMHOkheom5Ww" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="dht11.h" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/obj16/c_file_obj.gif" closeable="true">
           <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;dht11.h&quot; partName=&quot;dht11.h&quot; title=&quot;dht11.h&quot; tooltip=&quot;firmware/Core/Inc/dht11.h&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/firmware/Core/Inc/dht11.h&quot;/>&#xD;&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;0&quot; selectionTopPixel=&quot;0&quot;/>&#xD;&#xA;&lt;/editor>"/>
@@ -217,7 +221,7 @@
           <tags>org.eclipse.cdt.ui.editor.CEditor</tags>
         </children>
         <children xsi:type="basic:Part" xmi:id="_zKb8oSEoEfGMHOkheom5Ww" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="lcd_i2c.c" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/obj16/c_file_obj.gif" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;lcd_i2c.c&quot; partName=&quot;lcd_i2c.c&quot; title=&quot;lcd_i2c.c&quot; tooltip=&quot;firmware/Core/Src/lcd_i2c.c&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/firmware/Core/Src/lcd_i2c.c&quot;/>&#xD;&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;0&quot; selectionTopPixel=&quot;0&quot;/>&#xD;&#xA;&lt;/editor>"/>
+          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;lcd_i2c.c&quot; partName=&quot;lcd_i2c.c&quot; title=&quot;lcd_i2c.c&quot; tooltip=&quot;firmware/Core/Src/lcd_i2c.c&quot;>&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/firmware/Core/Src/lcd_i2c.c&quot;/>&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;0&quot; selectionTopPixel=&quot;555&quot;/>&#xA;&lt;/editor>"/>
           <tags>Editor</tags>
           <tags>removeOnHide</tags>
           <tags>org.eclipse.cdt.ui.editor.CEditor</tags>
@@ -227,14 +231,14 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKb8oiEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.navigator.ProjectExplorer" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Project Explorer" iconURI="platform:/plugin/org.eclipse.ui.navigator.resources/icons/full/eview16/resource_persp.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.ui.navigator.resources.ProjectExplorer"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.ui.navigator.resources"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view CommonNavigator.LINKING_ENABLED=&quot;0&quot; org.eclipse.cdt.ui.cview.groupincludes=&quot;false&quot; org.eclipse.cdt.ui.cview.groupmacros=&quot;false&quot; org.eclipse.cdt.ui.editor.CUChildren=&quot;true&quot; org.eclipse.ui.navigator.resources.workingSets.showTopLevelWorkingSets=&quot;0&quot;>&#xD;&#xA;&lt;lastRecentlyUsedFilters/>&#xD;&#xA;&lt;/view>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view CommonNavigator.LINKING_ENABLED=&quot;0&quot; org.eclipse.cdt.ui.cview.groupincludes=&quot;false&quot; org.eclipse.cdt.ui.cview.groupmacros=&quot;false&quot; org.eclipse.cdt.ui.editor.CUChildren=&quot;true&quot; org.eclipse.ui.navigator.resources.workingSets.showTopLevelWorkingSets=&quot;0&quot;>&#xA;&lt;lastRecentlyUsedFilters/>&#xA;&lt;/view>"/>
       <tags>View</tags>
       <tags>categoryTag:General</tags>
       <menus xmi:id="_zKb8oyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.navigator.ProjectExplorer">
         <tags>ViewMenu</tags>
         <tags>menuContribution:menu</tags>
       </menus>
-      <toolbar xmi:id="_zKb8tyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.navigator.ProjectExplorer"/>
+      <toolbar xmi:id="_zKb8tyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.navigator.ProjectExplorer" visible="false"/>
     </sharedElements>
     <sharedElements xsi:type="basic:Part" xmi:id="_zKb8vCEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.ui.CView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="C/C++ Projects" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/view16/cview.gif" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.cdt.internal.ui.cview.CView"/>
@@ -251,7 +255,7 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKb8viEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.ProblemView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Problems" iconURI="platform:/plugin/org.eclipse.ui.ide/icons/full/eview16/problems_view.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.ui.internal.views.markers.ProblemsView"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.ui.ide"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view PRIMARY_SORT_FIELD=&quot;org.eclipse.ui.ide.severityAndDescriptionField&quot; categoryGroup=&quot;org.eclipse.ui.ide.severity&quot; markerContentGenerator=&quot;org.eclipse.ui.ide.problemsGenerator&quot;>&#xD;&#xA;&lt;expanded>&#xD;&#xA;&lt;category IMemento.internal.id=&quot;Warnings (4 items)&quot;/>&#xD;&#xA;&lt;/expanded>&#xD;&#xA;&lt;columnWidths org.eclipse.ui.ide.locationField=&quot;90&quot; org.eclipse.ui.ide.markerType=&quot;90&quot; org.eclipse.ui.ide.pathField=&quot;120&quot; org.eclipse.ui.ide.resourceField=&quot;90&quot; org.eclipse.ui.ide.severityAndDescriptionField=&quot;300&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.severityAndDescriptionField&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.resourceField&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.pathField&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.locationField&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.markerType&quot;/>&#xD;&#xA;&lt;/view>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view PRIMARY_SORT_FIELD=&quot;org.eclipse.ui.ide.severityAndDescriptionField&quot; categoryGroup=&quot;org.eclipse.ui.ide.severity&quot; markerContentGenerator=&quot;org.eclipse.ui.ide.problemsGenerator&quot;>&#xA;&lt;expanded>&#xA;&lt;category IMemento.internal.id=&quot;Errors (2 items)&quot;/>&#xA;&lt;category IMemento.internal.id=&quot;Infos&quot;/>&#xA;&lt;/expanded>&#xA;&lt;columnWidths org.eclipse.ui.ide.locationField=&quot;90&quot; org.eclipse.ui.ide.markerType=&quot;90&quot; org.eclipse.ui.ide.pathField=&quot;120&quot; org.eclipse.ui.ide.resourceField=&quot;90&quot; org.eclipse.ui.ide.severityAndDescriptionField=&quot;300&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.severityAndDescriptionField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.resourceField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.pathField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.locationField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.markerType&quot;/>&#xA;&lt;/view>"/>
       <tags>View</tags>
       <tags>categoryTag:General</tags>
       <menus xmi:id="_zKb8vyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.ProblemView">
@@ -263,7 +267,7 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKb8xCEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.TaskList" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Tasks" iconURI="platform:/plugin/org.eclipse.ui.ide/icons/full/eview16/tasks_tsk.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.ui.internal.views.markers.TasksView"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.ui.ide"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view PRIMARY_SORT_FIELD=&quot;org.eclipse.ui.ide.completionField&quot; categoryGroup=&quot;none&quot; markerContentGenerator=&quot;org.eclipse.ui.ide.tasksGenerator&quot;>&#xD;&#xA;&lt;columnWidths org.eclipse.ui.ide.completionField=&quot;40&quot; org.eclipse.ui.ide.descriptionField=&quot;300&quot; org.eclipse.ui.ide.locationField=&quot;90&quot; org.eclipse.ui.ide.markerType=&quot;90&quot; org.eclipse.ui.ide.pathField=&quot;120&quot; org.eclipse.ui.ide.priorityField=&quot;30&quot; org.eclipse.ui.ide.resourceField=&quot;90&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.completionField&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.priorityField&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.descriptionField&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.resourceField&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.pathField&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.locationField&quot;/>&#xD;&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.markerType&quot;/>&#xD;&#xA;&lt;/view>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view PRIMARY_SORT_FIELD=&quot;org.eclipse.ui.ide.completionField&quot; categoryGroup=&quot;none&quot; markerContentGenerator=&quot;org.eclipse.ui.ide.tasksGenerator&quot;>&#xA;&lt;columnWidths org.eclipse.ui.ide.completionField=&quot;40&quot; org.eclipse.ui.ide.descriptionField=&quot;300&quot; org.eclipse.ui.ide.locationField=&quot;90&quot; org.eclipse.ui.ide.markerType=&quot;90&quot; org.eclipse.ui.ide.pathField=&quot;120&quot; org.eclipse.ui.ide.priorityField=&quot;30&quot; org.eclipse.ui.ide.resourceField=&quot;90&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.completionField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.priorityField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.descriptionField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.resourceField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.pathField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.locationField&quot;/>&#xA;&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.markerType&quot;/>&#xA;&lt;/view>"/>
       <tags>View</tags>
       <tags>categoryTag:General</tags>
       <menus xmi:id="_zKb8xSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.TaskList">
@@ -275,19 +279,19 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKb8yiEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.console.ConsoleView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Console" iconURI="platform:/plugin/org.eclipse.ui.console/icons/full/cview16/console_view.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.ui.internal.console.ConsoleView"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.ui.console"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view/>"/>
       <tags>View</tags>
       <tags>categoryTag:General</tags>
       <menus xmi:id="_zKb8yyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.console.ConsoleView">
         <tags>ViewMenu</tags>
         <tags>menuContribution:menu</tags>
       </menus>
-      <toolbar xmi:id="_zKb8zyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.console.ConsoleView"/>
+      <toolbar xmi:id="_zKb8zyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.console.ConsoleView" visible="false"/>
     </sharedElements>
     <sharedElements xsi:type="basic:Part" xmi:id="_zKdKCSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.PropertySheet" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Properties" iconURI="platform:/plugin/org.eclipse.ui.views/icons/full/eview16/prop_ps.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.ui.views.properties.PropertySheet"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.ui.views"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view/>"/>
       <tags>View</tags>
       <tags>categoryTag:General</tags>
       <menus xmi:id="_zKdKCiEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.PropertySheet">
@@ -299,14 +303,14 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKdKEyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.ContentOutline" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Outline" iconURI="platform:/plugin/org.eclipse.ui.views/icons/full/eview16/outline_co.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.ui.views.contentoutline.ContentOutline"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.ui.views"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view/>"/>
       <tags>View</tags>
       <tags>categoryTag:General</tags>
       <menus xmi:id="_zKdKFCEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.ContentOutline">
         <tags>ViewMenu</tags>
         <tags>menuContribution:menu</tags>
       </menus>
-      <toolbar xmi:id="_zKdKIiEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.ContentOutline"/>
+      <toolbar xmi:id="_zKdKIiEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.ContentOutline" visible="false"/>
     </sharedElements>
     <sharedElements xsi:type="basic:Part" xmi:id="_zKdKKSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.minimap.MinimapView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Minimap" iconURI="platform:/plugin/org.eclipse.ui.workbench.texteditor/icons/full/eview16/minimap.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.ui.internal.views.minimap.MinimapView"/>
@@ -317,7 +321,7 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKdKKiEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.make.ui.views.MakeView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Build Targets" iconURI="platform:/plugin/org.eclipse.cdt.make.ui/icons/view16/make_target.gif" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.cdt.make.ui.views.MakeView"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.cdt.make.ui"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view horizontalPosition=&quot;0&quot; verticalPosition=&quot;0&quot;/>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view horizontalPosition=&quot;0&quot; verticalPosition=&quot;0&quot;/>"/>
       <tags>View</tags>
       <tags>categoryTag:Make</tags>
       <menus xmi:id="_zKdKKyEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.make.ui.views.MakeView">
@@ -329,7 +333,7 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKdKPCEoEfGMHOkheom5Ww" elementId="com.st.stm32cube.ide.mcu.buildanalyzer.view" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Build Analyzer" iconURI="platform:/plugin/com.st.stm32cube.ide.mcu.buildanalyzer/icons/view_icon.gif" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="elf_analyzer.ElfAnalyzerView"/>
       <persistedState key="originalCompatibilityViewBundle" value="com.st.stm32cube.ide.mcu.buildanalyzer"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view/>"/>
       <tags>View</tags>
       <tags>categoryTag:C/C++</tags>
       <menus xmi:id="_zKdKPSEoEfGMHOkheom5Ww" elementId="com.st.stm32cube.ide.mcu.buildanalyzer.view">
@@ -341,7 +345,7 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKdKQSEoEfGMHOkheom5Ww" elementId="com.st.stm32cube.ide.mcu.stackanalyzer.stackanalyzer.view" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Static Stack Analyzer" iconURI="platform:/plugin/com.st.stm32cube.ide.mcu.stackanalyzer/icons/view_icon.gif" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="com.st.stm32cube.ide.mcu.stackanalyzer.ui.StackAnalyzerView"/>
       <persistedState key="originalCompatibilityViewBundle" value="com.st.stm32cube.ide.mcu.stackanalyzer"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view/>"/>
       <tags>View</tags>
       <tags>categoryTag:C/C++</tags>
       <menus xmi:id="_zKdKQiEoEfGMHOkheom5Ww" elementId="com.st.stm32cube.ide.mcu.stackanalyzer.stackanalyzer.view">
@@ -353,7 +357,7 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKdKRiEoEfGMHOkheom5Ww" elementId="com.st.stm32cube.ide.mcu.cyclomaticcomplexity.view" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Cyclomatic Complexity" iconURI="platform:/plugin/com.st.stm32cube.ide.mcu.cyclomaticcomplexity/icons/algorithm.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="com.st.stm32cube.ide.mcu.cyclomaticcomplexity.CyclomaticView"/>
       <persistedState key="originalCompatibilityViewBundle" value="com.st.stm32cube.ide.mcu.cyclomaticcomplexity"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view/>"/>
       <tags>View</tags>
       <tags>categoryTag:C/C++</tags>
       <menus xmi:id="_zKdKRyEoEfGMHOkheom5Ww" elementId="com.st.stm32cube.ide.mcu.cyclomaticcomplexity.view">
@@ -365,14 +369,14 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_zKdKSyEoEfGMHOkheom5Ww" elementId="org.eclipse.search.ui.views.SearchView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Search" iconURI="platform:/plugin/org.eclipse.search/icons/full/eview16/searchres.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.search2.internal.ui.SearchView"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.search"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view isPinned=&quot;false&quot;>&#xD;&#xA;&lt;view IMemento.internal.id=&quot;&quot; org.eclipse.search.lastActivation=&quot;0&quot;/>&#xD;&#xA;&lt;/view>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;view isPinned=&quot;false&quot;>&#xA;&lt;view IMemento.internal.id=&quot;&quot; org.eclipse.search.lastActivation=&quot;0&quot;/>&#xA;&lt;/view>"/>
       <tags>View</tags>
       <tags>categoryTag:General</tags>
       <menus xmi:id="_zKdKTCEoEfGMHOkheom5Ww" elementId="org.eclipse.search.ui.views.SearchView">
         <tags>ViewMenu</tags>
         <tags>menuContribution:menu</tags>
       </menus>
-      <toolbar xmi:id="_zKdKXCEoEfGMHOkheom5Ww" elementId="org.eclipse.search.ui.views.SearchView"/>
+      <toolbar xmi:id="_zKdKXCEoEfGMHOkheom5Ww" elementId="org.eclipse.search.ui.views.SearchView" visible="false"/>
     </sharedElements>
     <trimBars xmi:id="_zKdKbiEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.main.toolbar" contributorURI="platform:/plugin/org.eclipse.ui.workbench">
       <children xsi:type="menu:ToolBar" xmi:id="_zKdKbyEoEfGMHOkheom5Ww" elementId="group.file" toBeRendered="false">
@@ -381,7 +385,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_zKdKcSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.workbench.file">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_zKdKeSEoEfGMHOkheom5Ww" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.png" tooltip="Print" command="_zKfoMiEoEfGMHOkheom5Ww"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_5ROYcD97EfGgKPh50s6g9A" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.png" tooltip="Print" command="_zKfoMiEoEfGMHOkheom5Ww"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_zKdKgSEoEfGMHOkheom5Ww" elementId="group.edit" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -389,8 +393,8 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_zKdKgyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.workbench.edit">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_zKdKhSEoEfGMHOkheom5Ww" elementId="undo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/undo_edit.png" tooltip="Undo" command="_zKfoICEoEfGMHOkheom5Ww"/>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_zKdKhiEoEfGMHOkheom5Ww" elementId="redo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/redo_edit.png" tooltip="Redo" enabled="false" command="_zKfowyEoEfGMHOkheom5Ww"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_5RO_gD97EfGgKPh50s6g9A" elementId="undo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/undo_edit.png" tooltip="Undo" enabled="false" command="_zKfoICEoEfGMHOkheom5Ww"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_5RPmkD97EfGgKPh50s6g9A" elementId="redo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/redo_edit.png" tooltip="Redo" enabled="false" command="_zKfowyEoEfGMHOkheom5Ww"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_zKdKiyEoEfGMHOkheom5Ww" elementId="additions" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -414,10 +418,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_zKdKxyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.workbench.navigate">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_zKdKzSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.png" tooltip="Pin Editor" type="Check" command="_zKfn1yEoEfGMHOkheom5Ww"/>
-      </children>
-      <children xsi:type="menu:ToolBar" xmi:id="_zKdK1CEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.ui.editor.CEditor" visible="false">
-        <tags>Draggable</tags>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_5RQNoD97EfGgKPh50s6g9A" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.png" tooltip="Pin Editor" enabled="false" type="Check" command="_zKfn1yEoEfGMHOkheom5Ww"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_zKdK1SEoEfGMHOkheom5Ww" elementId="group.editor" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -459,273 +460,402 @@
     </trimBars>
     <trimBars xmi:id="_zKdxEyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.trim.vertical2" contributorURI="platform:/plugin/org.eclipse.ui.workbench" side="Right"/>
   </children>
+  <handlers xmi:id="_A0LB8j97EfGZS9W5WuFH1w" elementId="org.eclipse.e4.ui.workbench.renderers.swt.cocoa.ArrangeWindowHandler" contributorURI="platform:/fragment/org.eclipse.e4.ui.workbench.renderers.swt.cocoa" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.cocoa.ArrangeWindowHandler" command="_A0LB8T97EfGZS9W5WuFH1w"/>
+  <handlers xmi:id="_A0LB9D97EfGZS9W5WuFH1w" elementId="org.eclipse.e4.ui.workbench.renderers.swt.cocoa.MinimizeWindowHandler" contributorURI="platform:/fragment/org.eclipse.e4.ui.workbench.renderers.swt.cocoa" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.cocoa.MinimizeWindowHandler" command="_A0LB8z97EfGZS9W5WuFH1w"/>
+  <handlers xmi:id="_A0LpAD97EfGZS9W5WuFH1w" elementId="org.eclipse.e4.ui.workbench.renderers.swt.cocoa.ZoomWindowHandler" contributorURI="platform:/fragment/org.eclipse.e4.ui.workbench.renderers.swt.cocoa" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.cocoa.ZoomWindowHandler" command="_A0LB9T97EfGZS9W5WuFH1w"/>
+  <handlers xmi:id="_A0LpAj97EfGZS9W5WuFH1w" elementId="org.eclipse.e4.ui.workbench.renderers.swt.cocoa.CloseDialogHandler" contributorURI="platform:/fragment/org.eclipse.e4.ui.workbench.renderers.swt.cocoa" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.cocoa.CloseDialogHandler" command="_A0LpAT97EfGZS9W5WuFH1w"/>
   <bindingTables xmi:id="_zKdxFCEoEfGMHOkheom5Ww" contributorURI="platform:/plugin/org.eclipse.ui.workbench" bindingContext="_zKeYMSEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdxFSEoEfGMHOkheom5Ww" keySequence="CTRL+1" command="_zKfn0SEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxFiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+L" command="_zKfodyEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxFyEoEfGMHOkheom5Ww" keySequence="CTRL+SPACE" command="_zKfoByEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxGCEoEfGMHOkheom5Ww" keySequence="CTRL+V" command="_zKfnKSEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxGSEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+SPACE" command="_zKfn8iEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxGiEoEfGMHOkheom5Ww" keySequence="CTRL+A" command="_zKfolCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxGyEoEfGMHOkheom5Ww" keySequence="CTRL+C" command="_zKfnACEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxHCEoEfGMHOkheom5Ww" keySequence="CTRL+X" command="_zKfoKCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxHSEoEfGMHOkheom5Ww" keySequence="CTRL+Y" command="_zKfowyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxHiEoEfGMHOkheom5Ww" keySequence="CTRL+Z" command="_zKfoICEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxHyEoEfGMHOkheom5Ww" keySequence="ALT+PAGE_UP" command="_zKfo2SEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxICEoEfGMHOkheom5Ww" keySequence="ALT+PAGE_DOWN" command="_zKfnkyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxISEoEfGMHOkheom5Ww" keySequence="SHIFT+INSERT" command="_zKfnKSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxIiEoEfGMHOkheom5Ww" keySequence="ALT+F11" command="_zKfnaSEoEfGMHOkheom5Ww">
-      <tags>platform:win32</tags>
-    </bindings>
-    <bindings xmi:id="_zKdxIyEoEfGMHOkheom5Ww" keySequence="CTRL+F10" command="_zKfnSyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxJCEoEfGMHOkheom5Ww" keySequence="CTRL+INSERT" command="_zKfnACEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxJSEoEfGMHOkheom5Ww" keySequence="CTRL+PAGE_UP" command="_zKfoTCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxJiEoEfGMHOkheom5Ww" keySequence="CTRL+PAGE_DOWN" command="_zKfn2CEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxJyEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+F3" command="_zKfoPyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxKCEoEfGMHOkheom5Ww" keySequence="SHIFT+DEL" command="_zKfoKCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_Ay_9Rz97EfGZS9W5WuFH1w" keySequence="COMMAND+CTRL+F" command="_zKfnaSEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBLZD97EfGZS9W5WuFH1w" keySequence="SHIFT+F10" command="_zKfnziEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBydj97EfGZS9W5WuFH1w" keySequence="COMMAND+F10" command="_zKfnSyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzCZiz97EfGZS9W5WuFH1w" keySequence="CTRL+PAGE_UP" command="_zKfoTCEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDAkD97EfGZS9W5WuFH1w" keySequence="CTRL+PAGE_DOWN" command="_zKfn2CEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDAkj97EfGZS9W5WuFH1w" keySequence="COMMAND+X" command="_zKfoKCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDAkz97EfGZS9W5WuFH1w" keySequence="COMMAND+Z" command="_zKfoICEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDnoT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+Z" command="_zKfowyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDnpz97EfGZS9W5WuFH1w" keySequence="COMMAND+1" command="_zKfn0SEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOuT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+L" command="_zKfodyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc1j97EfGZS9W5WuFH1w" keySequence="COMMAND+V" command="_zKfnKSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc6D97EfGZS9W5WuFH1w" keySequence="COMMAND+A" command="_zKfolCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc6j97EfGZS9W5WuFH1w" keySequence="COMMAND+C" command="_zKfnACEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdxKSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.textEditorScope" bindingContext="_zKeYNiEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdxKiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+CR" command="_zKfoPSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxKyEoEfGMHOkheom5Ww" keySequence="CTRL+BS" command="_zKfm9yEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxLCEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+Q" command="_zKfnvyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxLSEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+J" command="_zKfnryEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxLiEoEfGMHOkheom5Ww" keySequence="CTRL++" command="_zKfnZyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxLyEoEfGMHOkheom5Ww" keySequence="CTRL+-" command="_zKfoeiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxMCEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+J" command="_zKfnyyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxMSEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+A" command="_zKfnHiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxMiEoEfGMHOkheom5Ww" keySequence="CTRL+J" command="_zKfnUSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxMyEoEfGMHOkheom5Ww" keySequence="CTRL+L" command="_zKfoGyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxNCEoEfGMHOkheom5Ww" keySequence="CTRL+D" command="_zKfnWyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxNSEoEfGMHOkheom5Ww" keySequence="CTRL+=" command="_zKfnZyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxNiEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Y" command="_zKfm7yEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxNyEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+DEL" command="_zKfoDCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxOCEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+X" command="_zKfnCyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxOSEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+Y" command="_zKfoeSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxOiEoEfGMHOkheom5Ww" keySequence="CTRL+DEL" command="_zKfoHSEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxOyEoEfGMHOkheom5Ww" keySequence="ALT+ARROW_UP" command="_zKfo1SEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxPCEoEfGMHOkheom5Ww" keySequence="ALT+ARROW_DOWN" command="_zKfnniEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxPSEoEfGMHOkheom5Ww" keySequence="SHIFT+END" command="_zKfogCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxPiEoEfGMHOkheom5Ww" keySequence="SHIFT+HOME" command="_zKfoZiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxPyEoEfGMHOkheom5Ww" keySequence="END" command="_zKfoWCEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxQCEoEfGMHOkheom5Ww" keySequence="INSERT" command="_zKfnQyEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxQSEoEfGMHOkheom5Ww" keySequence="F2" command="_zKfn2iEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxQiEoEfGMHOkheom5Ww" keySequence="HOME" command="_zKfogiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxQyEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+ARROW_UP" command="_zKfosCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxRCEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+ARROW_DOWN" command="_zKfooiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxRSEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+INSERT" command="_zKfnlyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxRiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+ARROW_LEFT" command="_zKfogyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxRyEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+ARROW_RIGHT" command="_zKfnoCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxSCEoEfGMHOkheom5Ww" keySequence="CTRL+F10" command="_zKfoOSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxSSEoEfGMHOkheom5Ww" keySequence="CTRL+END" command="_zKfnoyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxSiEoEfGMHOkheom5Ww" keySequence="CTRL+ARROW_UP" command="_zKfneyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxSyEoEfGMHOkheom5Ww" keySequence="CTRL+ARROW_DOWN" command="_zKfo7SEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxTCEoEfGMHOkheom5Ww" keySequence="CTRL+ARROW_LEFT" command="_zKfm-CEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxTSEoEfGMHOkheom5Ww" keySequence="CTRL+ARROW_RIGHT" command="_zKfnvCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxTiEoEfGMHOkheom5Ww" keySequence="CTRL+HOME" command="_zKfnKCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxTyEoEfGMHOkheom5Ww" keySequence="CTRL+NUMPAD_MULTIPLY" command="_zKfnviEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxUCEoEfGMHOkheom5Ww" keySequence="CTRL+NUMPAD_ADD" command="_zKfonSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxUSEoEfGMHOkheom5Ww" keySequence="CTRL+NUMPAD_SUBTRACT" command="_zKfoOyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxUiEoEfGMHOkheom5Ww" keySequence="CTRL+NUMPAD_DIVIDE" command="_zKfnfiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxUyEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+NUMPAD_MULTIPLY" command="_zKfnySEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxVCEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+NUMPAD_DIVIDE" command="_zKfnRCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxVSEoEfGMHOkheom5Ww" keySequence="ALT+/" command="_zKfohSEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxViEoEfGMHOkheom5Ww" keySequence="SHIFT+CR" command="_zKfogSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_Ay_9QD97EfGZS9W5WuFH1w" keySequence="CTRL+." command="_zKfohSEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_Ay_9ST97EfGZS9W5WuFH1w" keySequence="COMMAND+NUMPAD_MULTIPLY" command="_zKfnviEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_Ay_9Sj97EfGZS9W5WuFH1w" keySequence="COMMAND+NUMPAD_ADD" command="_zKfonSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_Ay_9Sz97EfGZS9W5WuFH1w" keySequence="COMMAND+NUMPAD_SUBTRACT" command="_zKfoOyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_Ay_9TD97EfGZS9W5WuFH1w" keySequence="COMMAND+NUMPAD_DIVIDE" command="_zKfnfiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzAkUT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+NUMPAD_MULTIPLY" command="_zKfnySEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzAkUz97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+NUMPAD_DIVIDE" command="_zKfnRCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzAkVj97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+ARROW_UP" command="_zKfosCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzBLYD97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+ARROW_DOWN" command="_zKfooiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzBLYT97EfGZS9W5WuFH1w" keySequence="ALT+ARROW_LEFT" command="_zKfm-CEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBLZT97EfGZS9W5WuFH1w" keySequence="ALT+ARROW_RIGHT" command="_zKfnvCEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBLaD97EfGZS9W5WuFH1w" keySequence="SHIFT+END" command="_zKfm9SEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBLaT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+INSERT" command="_zKfnlyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzBycT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+ARROW_LEFT" command="_zKfoZiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBycj97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+ARROW_RIGHT" command="_zKfogCEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBycz97EfGZS9W5WuFH1w" keySequence="SHIFT+HOME" command="_zKfn8CEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBydz97EfGZS9W5WuFH1w" keySequence="COMMAND+F10" command="_zKfoOSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzByej97EfGZS9W5WuFH1w" keySequence="COMMAND+END" command="_zKfnoyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzByez97EfGZS9W5WuFH1w" keySequence="END" command="_zKfnoyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBygT97EfGZS9W5WuFH1w" keySequence="COMMAND+ARROW_LEFT" command="_zKfogiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzCZgD97EfGZS9W5WuFH1w" keySequence="COMMAND+ARROW_RIGHT" command="_zKfoWCEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzCZgT97EfGZS9W5WuFH1w" keySequence="COMMAND+HOME" command="_zKfnKCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzCZgj97EfGZS9W5WuFH1w" keySequence="HOME" command="_zKfnKCEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzCZiT97EfGZS9W5WuFH1w" keySequence="ALT+SHIFT+ARROW_LEFT" command="_zKfogyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzCZij97EfGZS9W5WuFH1w" keySequence="ALT+SHIFT+ARROW_RIGHT" command="_zKfnoCEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDAkT97EfGZS9W5WuFH1w" keySequence="ALT+DEL" command="_zKfoHSEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDAlj97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+DEL" command="_zKfoDCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDAlz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Y" command="_zKfm7yEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDAmT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+X" command="_zKfnCyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDnoD97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+Y" command="_zKfoeSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDnqD97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+A" command="_zKfnHiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzEOtj97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+J" command="_zKfnryEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOuD97EfGZS9W5WuFH1w" keySequence="COMMAND++" command="_zKfnZyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOuj97EfGZS9W5WuFH1w" keySequence="COMMAND+-" command="_zKfoeiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc3D97EfGZS9W5WuFH1w" keySequence="COMMAND+J" command="_zKfnUSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc3z97EfGZS9W5WuFH1w" keySequence="COMMAND+L" command="_zKfoGyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc7D97EfGZS9W5WuFH1w" keySequence="COMMAND+D" command="_zKfnWyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzGD5j97EfGZS9W5WuFH1w" keySequence="COMMAND+=" command="_zKfnZyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzGD5z97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+CR" command="_zKfoPSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzGD6D97EfGZS9W5WuFH1w" keySequence="ALT+BS" command="_zKfm9yEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
   </bindingTables>
   <bindingTables xmi:id="_zKdxVyEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.ui.cEditorScope" bindingContext="_zKeYOiEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdxWCEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+SHIFT+C" command="_zKfo7yEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxWSEoEfGMHOkheom5Ww" keySequence="CTRL+TAB" command="_zKfo6SEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxWiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+P" command="_zKfoWiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxWyEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+T" command="_zKfn8SEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxXCEoEfGMHOkheom5Ww" keySequence="CTRL+7" command="_zKfnLCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxXSEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+H" command="_zKfnVCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxXiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+N" command="_zKfnuyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxXyEoEfGMHOkheom5Ww" keySequence="CTRL+/" command="_zKfnLCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxYCEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+O" command="_zKfoOCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxYSEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+A" command="_zKfoQCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxYiEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+S" command="_zKfoySEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxYyEoEfGMHOkheom5Ww" keySequence="CTRL+#" command="_zKfn5iEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxZCEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+C" command="_zKfnLCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxZSEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+F" command="_zKfo6iEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxZiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+G" command="_zKfm8iEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxZyEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+H" command="_zKfn1CEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxaCEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+I" command="_zKfnMCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxaSEoEfGMHOkheom5Ww" keySequence="CTRL+T" command="_zKfnqCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxaiEoEfGMHOkheom5Ww" keySequence="CTRL+I" command="_zKfnrSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxayEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+/" command="_zKfomyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxbCEoEfGMHOkheom5Ww" keySequence="CTRL+O" command="_zKfnEyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxbSEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+R" command="_zKfoESEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxbiEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+S" command="_zKfnTCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxbyEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+T" command="_zKfn6SEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxcCEoEfGMHOkheom5Ww" keySequence="CTRL+G" command="_zKfoviEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxcSEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+L" command="_zKfopCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxciEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+M" command="_zKfnHyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxcyEoEfGMHOkheom5Ww" keySequence="CTRL+=" command="_zKfn5iEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxdCEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+O" command="_zKfoKiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxdSEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Z" command="_zKfoKyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxdiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+\" command="_zKfnLSEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxdyEoEfGMHOkheom5Ww" keySequence="F3" command="_zKfo8iEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxeCEoEfGMHOkheom5Ww" keySequence="F4" command="_zKfolSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxeSEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+ARROW_UP" command="_zKfoFSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxeiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+ARROW_DOWN" command="_zKfnlSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxeyEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+ARROW_UP" command="_zKfoaSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxfCEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+ARROW_DOWN" command="_zKfo6yEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxfSEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+ARROW_LEFT" command="_zKfoCCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxfiEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+ARROW_RIGHT" command="_zKfobyEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxfyEoEfGMHOkheom5Ww" keySequence="ALT+C" command="_zKfnLiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxgCEoEfGMHOkheom5Ww" keySequence="SHIFT+TAB" command="_zKfnViEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_Ay_WMj97EfGZS9W5WuFH1w" keySequence="CTRL+TAB" command="_zKfo6SEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_Ay_9Qj97EfGZS9W5WuFH1w" keySequence="ALT+CTRL+H" command="_zKfn1CEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_Ay_9Qz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+SHIFT+C" command="_zKfo7yEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_Ay_9RD97EfGZS9W5WuFH1w" keySequence="COMMAND+CTRL+S" command="_zKfoySEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzCZgz97EfGZS9W5WuFH1w" keySequence="ALT+CTRL+ARROW_UP" command="_zKfoFSEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzCZhD97EfGZS9W5WuFH1w" keySequence="ALT+CTRL+ARROW_DOWN" command="_zKfnlSEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzCZhT97EfGZS9W5WuFH1w" keySequence="CTRL+SHIFT+END" command="_zKfobyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzCZhj97EfGZS9W5WuFH1w" keySequence="CTRL+SHIFT+PAGE_UP" command="_zKfoaSEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzCZhz97EfGZS9W5WuFH1w" keySequence="CTRL+SHIFT+PAGE_DOWN" command="_zKfo6yEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzCZiD97EfGZS9W5WuFH1w" keySequence="CTRL+SHIFT+HOME" command="_zKfoCCEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDAmD97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Z" command="_zKfoKyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDnpD97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+\" command="_zKfnLSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDnpT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+P" command="_zKfoWiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDnrD97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+T" command="_zKfn8SEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOsT97EfGZS9W5WuFH1w" keySequence="COMMAND+7" command="_zKfnLCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOtD97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+H" command="_zKfnVCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOuz97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+N" command="_zKfnuyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOvj97EfGZS9W5WuFH1w" keySequence="COMMAND+/" command="_zKfnLCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOvz97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+O" command="_zKfoOCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOwD97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+A" command="_zKfoQCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOwz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+R" command="_zKfoESEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzE1wD97EfGZS9W5WuFH1w" keySequence="COMMAND+#" command="_zKfn5iEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1wT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+C" command="_zKfnLCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1wz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+S" command="_zKfnTCEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzE1xD97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+T" command="_zKfn6SEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzE1xj97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+F" command="_zKfo6iEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1xz97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+G" command="_zKfm8iEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1yz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+I" command="_zKfnMCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1zT97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+L" command="_zKfopCEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzE1zz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+M" command="_zKfnHyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzFc0D97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+O" command="_zKfoKiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzFc1D97EfGZS9W5WuFH1w" keySequence="COMMAND+T" command="_zKfnqCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc2j97EfGZS9W5WuFH1w" keySequence="COMMAND+I" command="_zKfnrSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc5j97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+/" command="_zKfomyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc5z97EfGZS9W5WuFH1w" keySequence="COMMAND+O" command="_zKfnEyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzGD4j97EfGZS9W5WuFH1w" keySequence="COMMAND+G" command="_zKfoviEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzGD5T97EfGZS9W5WuFH1w" keySequence="COMMAND+=" command="_zKfn5iEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzGD6T97EfGZS9W5WuFH1w" keySequence="COMMAND+TAB" command="_zKfo6SEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdxgSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.contexts.window" bindingContext="_zKeYMiEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdxgiEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+SHIFT+L" command="_zKfnNiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxgyEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q O" command="_zKfngiEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxhCEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.ui.views.ContentOutline"/>
-    </bindings>
     <bindings xmi:id="_zKdxhSEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+B" command="_zKfniiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxhiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+R" command="_zKfo8CEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxhyEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q Q" command="_zKfngiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxiCEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+S" command="_zKfnYCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxiSEoEfGMHOkheom5Ww" keySequence="CTRL+3" command="_zKfn2SEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxiiEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q S" command="_zKfngiEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxiyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.search.ui.views.SearchView"/>
-    </bindings>
-    <bindings xmi:id="_zKdxjCEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q V" command="_zKfngiEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxjSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.debug.ui.VariableView"/>
-    </bindings>
-    <bindings xmi:id="_zKdxjiEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+G" command="_zKfndCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxjyEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+W" command="_zKfoJyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxkCEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q H" command="_zKfngiEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxkSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.ui.cheatsheets.views.CheatSheetView"/>
-    </bindings>
-    <bindings xmi:id="_zKdxkiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+K" command="_zKfndSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxkyEoEfGMHOkheom5Ww" keySequence="CTRL+," command="_zKfnLyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxlCEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q L" command="_zKfngiEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxlSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.pde.runtime.LogView"/>
-    </bindings>
-    <bindings xmi:id="_zKdxliEoEfGMHOkheom5Ww" keySequence="CTRL+." command="_zKfosyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxlyEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+B" command="_zKfndiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxmCEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+E" command="_zKfnkSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxmSEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q X" command="_zKfngiEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxmiEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.ui.views.ProblemView"/>
-    </bindings>
-    <bindings xmi:id="_zKdxmyEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q Y" command="_zKfngiEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxnCEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.team.sync.views.SynchronizeView"/>
-    </bindings>
-    <bindings xmi:id="_zKdxnSEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q Z" command="_zKfngiEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxniEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.team.ui.GenericHistoryView"/>
-    </bindings>
-    <bindings xmi:id="_zKdxnyEoEfGMHOkheom5Ww" keySequence="CTRL+P" command="_zKfoMiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxoCEoEfGMHOkheom5Ww" keySequence="CTRL+Q" command="_zKfoRiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxoSEoEfGMHOkheom5Ww" keySequence="CTRL+S" command="_zKfoeyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxoiEoEfGMHOkheom5Ww" keySequence="CTRL+W" command="_zKfoziEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxoyEoEfGMHOkheom5Ww" keySequence="CTRL+H" command="_zKfoBSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxpCEoEfGMHOkheom5Ww" keySequence="CTRL+K" command="_zKfnjCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxpSEoEfGMHOkheom5Ww" keySequence="CTRL+M" command="_zKfn_iEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxpiEoEfGMHOkheom5Ww" keySequence="CTRL+N" command="_zKfoyiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxpyEoEfGMHOkheom5Ww" keySequence="CTRL+B" command="_zKfnMyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxqCEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q B" command="_zKfngiEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxqSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.debug.ui.BreakpointView"/>
-    </bindings>
-    <bindings xmi:id="_zKdxqiEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+Q C" command="_zKfngiEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxqyEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.ui.console.ConsoleView"/>
-    </bindings>
-    <bindings xmi:id="_zKdxrCEoEfGMHOkheom5Ww" keySequence="CTRL+E" command="_zKfoGSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxrSEoEfGMHOkheom5Ww" keySequence="CTRL+F" command="_zKfnZiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxriEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+W" command="_zKforyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxryEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+N" command="_zKfoIyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxsCEoEfGMHOkheom5Ww" keySequence="CTRL+_" command="_zKfn9iEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxsSEoEfGMHOkheom5Ww" elementId="Splitter.isHorizontal" name="Splitter.isHorizontal" value="true"/>
-    </bindings>
-    <bindings xmi:id="_zKdxsiEoEfGMHOkheom5Ww" keySequence="CTRL+{" command="_zKfn9iEoEfGMHOkheom5Ww">
-      <parameters xmi:id="_zKdxsyEoEfGMHOkheom5Ww" elementId="Splitter.isHorizontal" name="Splitter.isHorizontal" value="false"/>
-    </bindings>
     <bindings xmi:id="_zKdxtCEoEfGMHOkheom5Ww" keySequence="SHIFT+F9" command="_zKfoNSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxtSEoEfGMHOkheom5Ww" keySequence="ALT+ARROW_LEFT" command="_zKfnTyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxtiEoEfGMHOkheom5Ww" keySequence="ALT+ARROW_RIGHT" command="_zKfoPiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxtyEoEfGMHOkheom5Ww" keySequence="SHIFT+F5" command="_zKfoqiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxuCEoEfGMHOkheom5Ww" keySequence="ALT+F7" command="_zKfnKiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxuSEoEfGMHOkheom5Ww" keySequence="F9" command="_zKfoXiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxuiEoEfGMHOkheom5Ww" keySequence="F11" command="_zKfokSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxuyEoEfGMHOkheom5Ww" keySequence="F12" command="_zKfoCiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxvCEoEfGMHOkheom5Ww" keySequence="F2" command="_zKfnMSEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxvSEoEfGMHOkheom5Ww" keySequence="F5" command="_zKfoWSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxviEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+F7" command="_zKfokiEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxvyEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+F8" command="_zKfn9SEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxwCEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+ARROW_LEFT" command="_zKfoRiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxwSEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+ARROW_RIGHT" command="_zKfngCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxwiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+F4" command="_zKfoJyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxwyEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+F6" command="_zKfnZSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxxCEoEfGMHOkheom5Ww" keySequence="CTRL+F7" command="_zKfnASEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxxSEoEfGMHOkheom5Ww" keySequence="CTRL+F8" command="_zKfn0yEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxxiEoEfGMHOkheom5Ww" keySequence="CTRL+F4" command="_zKfoziEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxxyEoEfGMHOkheom5Ww" keySequence="CTRL+F6" command="_zKfnbSEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxyCEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+F7" command="_zKfnpyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxySEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+NUMPAD_MULTIPLY" command="_zKfnXyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxyiEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+NUMPAD_DIVIDE" command="_zKfn-SEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxyyEoEfGMHOkheom5Ww" keySequence="DEL" command="_zKfnciEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdxzCEoEfGMHOkheom5Ww" keySequence="ALT+-" command="_zKfnFiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdxzSEoEfGMHOkheom5Ww" keySequence="ALT+CR" command="_zKfn5yEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_Ay-vID97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q B" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_Ay-vIT97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.debug.ui.BreakpointView"/>
+    </bindings>
+    <bindings xmi:id="_Ay-vIj97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q C" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_Ay-vIz97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.ui.console.ConsoleView"/>
+    </bindings>
+    <bindings xmi:id="_Ay-vJD97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q O" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_Ay-vJT97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.ui.views.ContentOutline"/>
+    </bindings>
+    <bindings xmi:id="_Ay-vJj97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q Q" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_Ay-vJz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q S" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_Ay-vKD97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.search.ui.views.SearchView"/>
+    </bindings>
+    <bindings xmi:id="_Ay_WMD97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q V" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_Ay_WMT97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.debug.ui.VariableView"/>
+    </bindings>
+    <bindings xmi:id="_Ay_WMz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q H" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_Ay_WND97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.ui.cheatsheets.views.CheatSheetView"/>
+    </bindings>
+    <bindings xmi:id="_Ay_WNT97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q L" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_Ay_WNj97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.pde.runtime.LogView"/>
+    </bindings>
+    <bindings xmi:id="_Ay_WNz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q X" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_Ay_WOD97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.ui.views.ProblemView"/>
+    </bindings>
+    <bindings xmi:id="_Ay_WOT97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q Y" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_Ay_WOj97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.team.sync.views.SynchronizeView"/>
+    </bindings>
+    <bindings xmi:id="_Ay_WOz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+Q Z" command="_zKfngiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_Ay_WPD97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.views.showView.viewId" name="org.eclipse.ui.views.showView.viewId" value="org.eclipse.team.ui.GenericHistoryView"/>
+    </bindings>
+    <bindings xmi:id="_Ay_9RT97EfGZS9W5WuFH1w" keySequence="CTRL+M" command="_zKfn_iEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_Ay_9SD97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+SHIFT+L" command="_zKfnNiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzAkUD97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+NUMPAD_MULTIPLY" command="_zKfnXyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzAkUj97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+NUMPAD_DIVIDE" command="_zKfn-SEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzAkVD97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+F7" command="_zKfokiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzAkVT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+F8" command="_zKfn9SEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzBLYj97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+F10" command="_zKfnFiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBLYz97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+ARROW_LEFT" command="_zKfnTyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBLZj97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+ARROW_RIGHT" command="_zKfoPiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBLZz97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+F11" command="_zKfoWyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBycD97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+F6" command="_zKfnZSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzBydD97EfGZS9W5WuFH1w" keySequence="COMMAND+F7" command="_zKfnASEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzBydT97EfGZS9W5WuFH1w" keySequence="COMMAND+F8" command="_zKfn0yEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzByeD97EfGZS9W5WuFH1w" keySequence="COMMAND+F11" command="_zKfokSEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzByeT97EfGZS9W5WuFH1w" keySequence="COMMAND+F12" command="_zKfoCiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzBygD97EfGZS9W5WuFH1w" keySequence="COMMAND+F6" command="_zKfnbSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDAlD97EfGZS9W5WuFH1w" keySequence="COMMAND+[" command="_zKfnTyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDAlT97EfGZS9W5WuFH1w" keySequence="COMMAND+]" command="_zKfoPiEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDnoj97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+[" command="_zKfn9iEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_AzDnoz97EfGZS9W5WuFH1w" elementId="Splitter.isHorizontal" name="Splitter.isHorizontal" value="false"/>
+    </bindings>
+    <bindings xmi:id="_AzDnqT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+R" command="_zKfo8CEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDnqj97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+S" command="_zKfnYCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDnqz97EfGZS9W5WuFH1w" keySequence="COMMAND+3" command="_zKfn2SEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOsj97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+G" command="_zKfndCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOsz97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+W" command="_zKfoJyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOtz97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+K" command="_zKfndSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOvD97EfGZS9W5WuFH1w" keySequence="COMMAND+." command="_zKfosyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOwT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+B" command="_zKfndiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1xT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+E" command="_zKfnkSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1yj97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+W" command="_zKforyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzE10T97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+N" command="_zKfoIyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzFc0T97EfGZS9W5WuFH1w" keySequence="COMMAND+P" command="_zKfoMiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc0z97EfGZS9W5WuFH1w" keySequence="COMMAND+S" command="_zKfoeyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc2T97EfGZS9W5WuFH1w" keySequence="COMMAND+W" command="_zKfoziEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc2z97EfGZS9W5WuFH1w" keySequence="COMMAND+I" command="_zKfn5yEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzFc3T97EfGZS9W5WuFH1w" keySequence="COMMAND+K" command="_zKfnjCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc4D97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+-" command="_zKfn9iEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+      <parameters xmi:id="_AzFc4T97EfGZS9W5WuFH1w" elementId="Splitter.isHorizontal" name="Splitter.isHorizontal" value="true"/>
+    </bindings>
+    <bindings xmi:id="_AzFc4z97EfGZS9W5WuFH1w" keySequence="COMMAND+N" command="_zKfoyiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc5T97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+." command="_zKfnLyEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzFc6T97EfGZS9W5WuFH1w" keySequence="COMMAND+B" command="_zKfnMyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc7T97EfGZS9W5WuFH1w" keySequence="COMMAND+E" command="_zKfoGSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzGD4D97EfGZS9W5WuFH1w" keySequence="COMMAND+F" command="_zKfnZiEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdxziEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.genericeditor.genericEditorContext" bindingContext="_zKeYOCEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdxzyEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+P" command="_zKfobSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx0CEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+G" command="_zKfoVyEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx0SEoEfGMHOkheom5Ww" keySequence="F3" command="_zKfoRyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzDnpj97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+P" command="_zKfobSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1yT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+G" command="_zKfoVyEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdx0iEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.ui.cViewScope" bindingContext="_zKeYRiEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdx0yEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+T" command="_zKfn8SEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx1CEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+H" command="_zKfnVCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx1SEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+G" command="_zKfm8iEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx1iEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+H" command="_zKfn1CEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx1yEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+I" command="_zKfnMCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx2CEoEfGMHOkheom5Ww" keySequence="ALT+SHIFT+R" command="_zKfoESEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx2SEoEfGMHOkheom5Ww" keySequence="CTRL+G" command="_zKfoviEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx2iEoEfGMHOkheom5Ww" keySequence="F3" command="_zKfo8iEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx2yEoEfGMHOkheom5Ww" keySequence="F4" command="_zKfolSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_Ay_9QT97EfGZS9W5WuFH1w" keySequence="ALT+CTRL+H" command="_zKfn1CEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzDnrT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+T" command="_zKfn8SEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOtT97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+H" command="_zKfnVCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOwj97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+R" command="_zKfoESEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzE1yD97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+G" command="_zKfm8iEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1zD97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+I" command="_zKfnMCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzGD4z97EfGZS9W5WuFH1w" keySequence="COMMAND+G" command="_zKfoviEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdx3CEoEfGMHOkheom5Ww" elementId="org.eclipse.tm.terminal.EditContext" bindingContext="_zKeYNCEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdx3SEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+V" command="_zKfobCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx3iEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+C" command="_zKfn3iEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx3yEoEfGMHOkheom5Ww" keySequence="ALT+ARROW_UP" command="_zKfm9iEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx4CEoEfGMHOkheom5Ww" keySequence="ALT+ARROW_RIGHT" command="_zKfojiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx4SEoEfGMHOkheom5Ww" keySequence="SHIFT+INSERT" command="_zKfobCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx4iEoEfGMHOkheom5Ww" keySequence="CTRL+INSERT" command="_zKfn3iEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzByfD97EfGZS9W5WuFH1w" keySequence="COMMAND+INSERT" command="_zKfn3iEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOsD97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+V" command="_zKfobCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1wj97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+C" command="_zKfn3iEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc1z97EfGZS9W5WuFH1w" keySequence="COMMAND+V" command="_zKfobCEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
+    <bindings xmi:id="_AzFc6z97EfGZS9W5WuFH1w" keySequence="COMMAND+C" command="_zKfn3iEoEfGMHOkheom5Ww">
+      <tags>platform:cocoa</tags>
+    </bindings>
   </bindingTables>
   <bindingTables xmi:id="_zKdx4yEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.make.ui.makefileEditorScope" bindingContext="_zKeYOSEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdx5CEoEfGMHOkheom5Ww" keySequence="CTRL+/" command="_zKfnhyEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx5SEoEfGMHOkheom5Ww" keySequence="F3" command="_zKfnWSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzEOvT97EfGZS9W5WuFH1w" keySequence="COMMAND+/" command="_zKfnhyEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdx5iEoEfGMHOkheom5Ww" elementId="org.eclipse.debug.ui.memoryview" bindingContext="_zKeYPiEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdx5yEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+M" command="_zKfokyEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx6CEoEfGMHOkheom5Ww" keySequence="ALT+CTRL+N" command="_zKfooSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx6SEoEfGMHOkheom5Ww" keySequence="CTRL+T" command="_zKfn4SEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx6iEoEfGMHOkheom5Ww" keySequence="CTRL+W" command="_zKfnSSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx6yEoEfGMHOkheom5Ww" keySequence="CTRL+N" command="_zKfnaiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE1zj97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+M" command="_zKfokyEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzE10D97EfGZS9W5WuFH1w" keySequence="ALT+COMMAND+N" command="_zKfooSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc1T97EfGZS9W5WuFH1w" keySequence="COMMAND+T" command="_zKfn4SEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc2D97EfGZS9W5WuFH1w" keySequence="COMMAND+W" command="_zKfnSSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc4j97EfGZS9W5WuFH1w" keySequence="COMMAND+N" command="_zKfnaiEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdx7CEoEfGMHOkheom5Ww" elementId="org.eclipse.debug.ui.debugging" bindingContext="_zKeYPyEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdx7SEoEfGMHOkheom5Ww" keySequence="CTRL+R" command="_zKfnByEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx7iEoEfGMHOkheom5Ww" keySequence="F7" command="_zKfouiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx7yEoEfGMHOkheom5Ww" keySequence="F8" command="_zKfnPyEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx8CEoEfGMHOkheom5Ww" keySequence="F5" command="_zKfnQCEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx8SEoEfGMHOkheom5Ww" keySequence="F6" command="_zKfoiSEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx8iEoEfGMHOkheom5Ww" keySequence="CTRL+F2" command="_zKfoDSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzByfj97EfGZS9W5WuFH1w" keySequence="COMMAND+F2" command="_zKfoDSEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc0j97EfGZS9W5WuFH1w" keySequence="COMMAND+R" command="_zKfnByEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdx8yEoEfGMHOkheom5Ww" elementId="org.eclipse.debug.ui.memory.abstractasynctablerendering" bindingContext="_zKeYQCEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdx9CEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+," command="_zKfoSCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx9SEoEfGMHOkheom5Ww" keySequence="CTRL+SHIFT+." command="_zKfn-yEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdx9iEoEfGMHOkheom5Ww" keySequence="CTRL+G" command="_zKfn_CEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc3j97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+," command="_zKfoSCEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzFc5D97EfGZS9W5WuFH1w" keySequence="COMMAND+SHIFT+." command="_zKfn-yEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzGD5D97EfGZS9W5WuFH1w" keySequence="COMMAND+G" command="_zKfn_CEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdx9yEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.dsf.debug.ui.disassembly.context" bindingContext="_zKeYQyEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdx-CEoEfGMHOkheom5Ww" keySequence="CTRL+G" command="_zKfoxiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx-SEoEfGMHOkheom5Ww" keySequence="HOME" command="_zKfn3CEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzGD4T97EfGZS9W5WuFH1w" keySequence="COMMAND+G" command="_zKfoxiEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdx-iEoEfGMHOkheom5Ww" elementId="org.eclipse.debug.ui.console" bindingContext="_zKeYOyEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdx-yEoEfGMHOkheom5Ww" keySequence="CTRL+Z" command="_zKforSEoEfGMHOkheom5Ww">
-      <tags>platform:win32</tags>
-    </bindings>
+    <bindings xmi:id="_Ay_9Rj97EfGZS9W5WuFH1w" keySequence="CTRL+D" command="_zKforSEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdx_CEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.debug.ui.debugging" bindingContext="_zKeYRCEoEfGMHOkheom5Ww">
     <bindings xmi:id="_zKdx_SEoEfGMHOkheom5Ww" keySequence="SHIFT+F7" command="_zKfnWCEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx_iEoEfGMHOkheom5Ww" keySequence="SHIFT+F8" command="_zKfn9CEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdx_yEoEfGMHOkheom5Ww" keySequence="SHIFT+F5" command="_zKfoiiEoEfGMHOkheom5Ww"/>
     <bindings xmi:id="_zKdyACEoEfGMHOkheom5Ww" keySequence="SHIFT+F6" command="_zKfnNCEoEfGMHOkheom5Ww"/>
-    <bindings xmi:id="_zKdyASEoEfGMHOkheom5Ww" keySequence="CTRL+F5" command="_zKfohiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzByfz97EfGZS9W5WuFH1w" keySequence="COMMAND+F5" command="_zKfohiEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdyAiEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.ui.macroExpansionHoverScope" bindingContext="_zKeYSCEoEfGMHOkheom5Ww">
     <bindings xmi:id="_zKdyAyEoEfGMHOkheom5Ww" keySequence="ALT+ARROW_LEFT" command="_zKfnqiEoEfGMHOkheom5Ww"/>
@@ -736,7 +866,7 @@
     <bindings xmi:id="_zKdyByEoEfGMHOkheom5Ww" keySequence="F3" command="_zKfo8iEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdyCCEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.console.ConsoleView" bindingContext="_zKeYPSEoEfGMHOkheom5Ww">
-    <bindings xmi:id="_zKdyCSEoEfGMHOkheom5Ww" keySequence="CTRL+INSERT" command="_zKfnXiEoEfGMHOkheom5Ww"/>
+    <bindings xmi:id="_AzByfT97EfGZS9W5WuFH1w" keySequence="COMMAND+INSERT" command="_zKfnXiEoEfGMHOkheom5Ww"/>
   </bindingTables>
   <bindingTables xmi:id="_zKdyCiEoEfGMHOkheom5Ww" elementId="org.eclipse.tm.terminal.TerminalContext" bindingContext="_zKeYRSEoEfGMHOkheom5Ww">
     <bindings xmi:id="_zKdyCyEoEfGMHOkheom5Ww" keySequence="ALT+Y" command="_zKfnEiEoEfGMHOkheom5Ww"/>
@@ -791,6 +921,9 @@
   <bindingTables xmi:id="_zKeYLiEoEfGMHOkheom5Ww" bindingContext="_zKeYaiEoEfGMHOkheom5Ww"/>
   <bindingTables xmi:id="_zKeYLyEoEfGMHOkheom5Ww" bindingContext="_zKeYayEoEfGMHOkheom5Ww"/>
   <bindingTables xmi:id="_zKeYMCEoEfGMHOkheom5Ww" bindingContext="_zKeYbCEoEfGMHOkheom5Ww"/>
+  <bindingTables xmi:id="_A0LpAz97EfGZS9W5WuFH1w" contributorURI="platform:/fragment/org.eclipse.e4.ui.workbench.renderers.swt.cocoa" bindingContext="_zKeYRyEoEfGMHOkheom5Ww">
+    <bindings xmi:id="_5I8mMD97EfGgKPh50s6g9A" keySequence="M1+W" command="_A0LpAT97EfGZS9W5WuFH1w"/>
+  </bindingTables>
   <rootContext xmi:id="_zKeYMSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.contexts.dialogAndWindow" contributorURI="platform:/plugin/org.eclipse.ui.workbench" name="In Dialogs and Windows" description="Either a dialog or a window is open">
     <children xmi:id="_zKeYMiEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.contexts.window" contributorURI="platform:/plugin/org.eclipse.ui.workbench" name="In Windows" description="A window is open">
       <children xmi:id="_zKeYMyEoEfGMHOkheom5Ww" elementId="org.eclipse.e4.ui.contexts.views" contributorURI="platform:/plugin/org.eclipse.ui.workbench" name="%bindingcontext.name.bindingView"/>
@@ -1008,12 +1141,6 @@
     <persistedState key="originalCompatibilityViewBundle" value="com.st.stm32cube.ide.mcu.threadx"/>
     <tags>View</tags>
     <tags>categoryTag:ThreadX</tags>
-  </descriptors>
-  <descriptors xmi:id="_zKeYhyEoEfGMHOkheom5Ww" elementId="com.st.stm32cube.ide.mpu.flashmemory.programmer.view" label="Flash Memories Programmer" iconURI="platform:/plugin/com.st.stm32cube.ide.mpu.flashmemory.programmer/icons/soc.png" tooltip="" category="C/C++" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
-    <persistedState key="originalCompatibilityViewClass" value="com.st.stm32cube.ide.mpu.flashmemory.programmer.views.FlashMemoryProgrammerView"/>
-    <persistedState key="originalCompatibilityViewBundle" value="com.st.stm32cube.ide.mpu.flashmemory.programmer"/>
-    <tags>View</tags>
-    <tags>categoryTag:C/C++</tags>
   </descriptors>
   <descriptors xmi:id="_zKeYiCEoEfGMHOkheom5Ww" elementId="org.eclipse.cdt.codan.internal.ui.views.ProblemDetails" label="Problem Details" iconURI="platform:/plugin/org.eclipse.cdt.codan.ui/icons/edit_bug.gif" tooltip="" category="C/C++" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
     <persistedState key="originalCompatibilityViewClass" value="org.eclipse.cdt.codan.internal.ui.views.ProblemDetails"/>
@@ -1271,18 +1398,18 @@
     <tags>View</tags>
     <tags>categoryTag:General</tags>
   </descriptors>
-  <trimContributions xmi:id="_zKfm3iEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.ide.application.trimcontribution.QuickAccess" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" toBeRendered="false" parentId="org.eclipse.ui.main.toolbar" positionInParent="last">
-    <children xsi:type="menu:ToolControl" xmi:id="_zKfm3yEoEfGMHOkheom5Ww" elementId="Spacer Glue" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.LayoutModifierToolControl">
+  <trimContributions xmi:id="_2r10UF9tEeO-yojH_y4TJA" elementId="org.eclipse.ui.ide.application.trimcontribution.QuickAccess" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" toBeRendered="false" parentId="org.eclipse.ui.main.toolbar" positionInParent="last">
+    <children xsi:type="menu:ToolControl" xmi:id="_76uUAF9tEeO-yojH_y4TJA" elementId="Spacer Glue" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.LayoutModifierToolControl">
       <tags>glue</tags>
       <tags>move_after:PerspectiveSpacer</tags>
       <tags>SHOW_RESTORE_MENU</tags>
     </children>
-    <children xsi:type="menu:ToolControl" xmi:id="_zKfm4CEoEfGMHOkheom5Ww" elementId="SearchField" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.quickaccess.SearchField">
+    <children xsi:type="menu:ToolControl" xmi:id="_8tJPcF9tEeO-yojH_y4TJA" elementId="SearchField" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.quickaccess.SearchField">
       <tags>move_after:Spacer Glue</tags>
       <tags>HIDEABLE</tags>
       <tags>SHOW_RESTORE_MENU</tags>
     </children>
-    <children xsi:type="menu:ToolControl" xmi:id="_zKfm4SEoEfGMHOkheom5Ww" elementId="Search-PS Glue" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.LayoutModifierToolControl">
+    <children xsi:type="menu:ToolControl" xmi:id="_9LgmcF9tEeO-yojH_y4TJA" elementId="Search-PS Glue" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.LayoutModifierToolControl">
       <tags>glue</tags>
       <tags>move_after:SearchField</tags>
       <tags>SHOW_RESTORE_MENU</tags>
@@ -1927,6 +2054,10 @@
   <commands xmi:id="_zKfpSyEoEfGMHOkheom5Ww" elementId="AUTOGEN:::org.eclipse.debug.ui.memoryView.toolbar/org.eclipse.debug.ui.togglesplitpane" commandName="Toggle Split Pane" description="Toggle Split Pane" category="_zKfpeSEoEfGMHOkheom5Ww"/>
   <commands xmi:id="_zKfpTCEoEfGMHOkheom5Ww" elementId="AUTOGEN:::org.eclipse.debug.ui.memoryView.toolbar/org.eclipse.debug.ui.switchMemoryBlock" commandName="Switch Memory Monitor" description="Switch Memory Monitor" category="_zKfpeSEoEfGMHOkheom5Ww"/>
   <commands xmi:id="_zKfpTSEoEfGMHOkheom5Ww" elementId="AUTOGEN:::org.eclipse.debug.ui.memoryView.toolbar/org.eclipse.debug.ui.memoryViewPreferencesAction" commandName="Preferences..." description="&amp;Preferences..." category="_zKfpeSEoEfGMHOkheom5Ww"/>
+  <commands xmi:id="_A0LB8T97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.cocoa.arrangeWindowsInFront" contributorURI="platform:/fragment/org.eclipse.e4.ui.workbench.renderers.swt.cocoa" commandName="%command.arrangeWindows.name" description="%command.arrangeWindows.desc" category="_zKfpaCEoEfGMHOkheom5Ww"/>
+  <commands xmi:id="_A0LB8z97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.cocoa.minimizeWindow" contributorURI="platform:/fragment/org.eclipse.e4.ui.workbench.renderers.swt.cocoa" commandName="%command.minimize.name" description="%command.minimize.desc" category="_zKfpaCEoEfGMHOkheom5Ww"/>
+  <commands xmi:id="_A0LB9T97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.cocoa.zoomWindow" contributorURI="platform:/fragment/org.eclipse.e4.ui.workbench.renderers.swt.cocoa" commandName="%command.zoom.name" description="%command.zoom.desc" category="_zKfpaCEoEfGMHOkheom5Ww"/>
+  <commands xmi:id="_A0LpAT97EfGZS9W5WuFH1w" elementId="org.eclipse.ui.cocoa.closeDialog" contributorURI="platform:/fragment/org.eclipse.e4.ui.workbench.renderers.swt.cocoa" commandName="%command.closeDialog.name" description="%command.closeDialog.desc" category="_zKfpaCEoEfGMHOkheom5Ww"/>
   <addons xmi:id="_zKfpTiEoEfGMHOkheom5Ww" elementId="org.eclipse.e4.core.commands.service" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.core.commands/org.eclipse.e4.core.commands.CommandServiceAddon"/>
   <addons xmi:id="_zKfpTyEoEfGMHOkheom5Ww" elementId="org.eclipse.e4.ui.contexts.service" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.services/org.eclipse.e4.ui.services.ContextServiceAddon"/>
   <addons xmi:id="_zKfpUCEoEfGMHOkheom5Ww" elementId="org.eclipse.e4.ui.bindings.service" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.bindings/org.eclipse.e4.ui.bindings.BindingServiceAddon"/>
@@ -1940,6 +2071,7 @@
   <addons xmi:id="_zKfpWCEoEfGMHOkheom5Ww" elementId="SplitterAddon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.splitteraddon.SplitterAddon"/>
   <addons xmi:id="_zKfpWSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.ide.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
   <addons xmi:id="_zKfpWiEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.ide.application.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.ide.application/org.eclipse.ui.internal.ide.application.addons.ModelCleanupAddon"/>
+  <addons xmi:id="_A0LB8D97EfGZS9W5WuFH1w" elementId="org.eclipse.e4.ui.workbench.renderers.swt.cocoa.CocoaUIHandler" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.cocoa.CocoaUIHandler"/>
   <categories xmi:id="_zKfpWyEoEfGMHOkheom5Ww" elementId="org.eclipse.team.ui.category.team" name="Version control (Team)" description="Actions that apply when working with a version control system"/>
   <categories xmi:id="_zKfpXCEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.category.views" name="Views" description="Commands for opening views"/>
   <categories xmi:id="_zKfpXSEoEfGMHOkheom5Ww" elementId="org.eclipse.ui.category.edit" name="Edit"/>

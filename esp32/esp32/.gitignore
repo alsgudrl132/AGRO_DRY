@@ -1,0 +1,16 @@
+
+config.h
+ 
+# Arduino/IDE 빌드 파일
+.pio/
+.vscode/
+build/
+*.bin
+*.elf
+ 
+# macOS
+.DS_Store
+ 
+# Windows
+Thumbs.db
+ 
