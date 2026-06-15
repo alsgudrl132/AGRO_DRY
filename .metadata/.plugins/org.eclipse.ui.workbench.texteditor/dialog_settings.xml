@@ -3,6 +3,8 @@
 	<item key="hasShownOverlayPopupBefore" value="true"/>
 	<item key="replaceBarOpen" value="false"/>
 	<list key="searchhistory">
+		<item value="uart2"/>
+		<item value="huart1"/>
 		<item value="transmit"/>
 		<item value="lcd_"/>
 	</list>
